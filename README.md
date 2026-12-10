@@ -3,9 +3,9 @@
 **Shaun Farmer** | Old Dominion University | CompTIA Security+  
 CYSE 301 • Fall 2026
 
-I completed hands-on cybersecurity labs using virtual machines and classroom network captures. This portfolio shows what I did, the results I obtained, and screenshots of my actual work.
+This portfolio features my CYSE 301 Assignments 2–6, completed using virtual machines and classroom network captures. This portfolio shows what I did, the results I obtained, and screenshots of my actual work.
 
-**7 lab write-ups · 29 screenshots · 5 Word reports**
+**6 lab write-ups · 29 screenshots · 5 assignment reports**
 
 ## My labs
 
@@ -13,7 +13,6 @@ Click any lab to see a short explanation, results, and screenshot evidence.
 
 | Lab | What I did | Evidence |
 | --- | --- | --- |
-| [Network Traffic Analysis](labs/01-traffic-analysis/README.md) | Captured and examined network packets. | [View Assignment 2 (PDF)](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.pdf) |
 | [Network Scanning](labs/02-network-scanning/README.md) | Found active hosts, open ports and services. | [View Assignment 2 (PDF)](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.pdf) |
 | [Firewall Configuration](labs/03-firewall-configuration/README.md) | Blocked ping traffic while allowing FTP. | [View Assignment 2 (PDF)](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.pdf) |
 | [Windows Penetration Testing](labs/04-windows-security-testing/README.md) | Tested security weaknesses on Windows virtual machines. | [View Assignment 3 (PDF)](labs/04-windows-security-testing/reports/Assignment-03-Windows-Penetration-Testing-redacted.pdf) |
@@ -25,7 +24,7 @@ Click any lab to see a short explanation, results, and screenshot evidence.
 
 Read the PDF reports for more detail, or download the editable Word copies.
 
-- **Assignment 2 — Sword vs. Shield** — [PDF](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.pdf) · [Word](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx) — traffic, scanning and firewalls
+- **Assignment 2 — Sword vs. Shield** — [PDF](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.pdf) · [Word](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx) — network scanning and firewalls
 - **Assignment 3 — Windows Penetration Testing** — [PDF](labs/04-windows-security-testing/reports/Assignment-03-Windows-Penetration-Testing-redacted.pdf) · [Word](labs/04-windows-security-testing/reports/Assignment-03-Windows-Penetration-Testing-redacted.docx)
 - **Assignment 4 — Password Auditing** — [PDF](labs/05-password-auditing/reports/Assignment-04-Password-Auditing-redacted.pdf) · [Word](labs/05-password-auditing/reports/Assignment-04-Password-Auditing-redacted.docx)
 - **Assignment 5 — Wireless Security** — [PDF](labs/06-wireless-security/reports/Assignment-05-Wireless-Security-redacted.pdf) · [Word](labs/06-wireless-security/reports/Assignment-05-Wireless-Security-redacted.docx)
