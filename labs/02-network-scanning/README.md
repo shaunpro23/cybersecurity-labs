@@ -1,48 +1,43 @@
-# Network Scanning and Service Discovery
+# Network Scanning
 
-**Module 2 | Fall 2026 | CYSE 301**
+[← Back to all labs](../../README.md)
 
-## Objective
-Identify exposed network services and interpret scan results in an authorized virtual environment.
+**Tools used:** Nmap, Kali Linux  
+**Course:** CYSE 301 | Fall 2026
 
-## Lab environment
-Nmap, virtual test hosts and a controlled network.
+## What I did
 
-## Coursework activities
-- Review scan output for host availability, open ports and service versions.
-- Interpret open, closed and filtered port states.
-- Examine operating-system fingerprinting and service identification.
-- Evaluate AI-generated scan interpretations and distinguish supported findings from assumptions.
-- Consider whether services are internal or internet-facing when prioritizing risk.
+I scanned a virtual network to find active devices, open ports and the services running on those devices. I also compared an AI-generated interpretation with my scan results.
 
-## Security analysis
-Open ports indicate reachable services, not necessarily exploitable vulnerabilities. Version identification and OS estimates require validation. Risk depends on exposure, configuration, patch status and business purpose.
+## My results
 
-## SOC relevance
-Asset discovery, vulnerability triage and critical evaluation of automated analysis.
+I found four responding hosts and identified services such as FTP, SSH, DNS, web servers, Splunk and Windows file sharing. Some operating system results were only estimates.
 
-## Documented results
+## Proof of my work
 
-The initial scan identified four responding hosts. The report records DNS, HTTP/HTTPS, FTP, SSH, Windows RPC/NetBIOS/SMB and services associated with Splunk. The service scan reported nginx and estimated operating systems; fingerprinting was explicitly uncertain. In the AI evaluation, the student noted that filtered ports, OS uncertainty and internet exposure required additional verification.
+**My initial Nmap scan shows responding hosts and their open ports.**
 
-## Original coursework report (Word)
+![My initial Nmap scan shows responding hosts and their open ports.](screenshots/01-initial-port-scan.jpg)
 
-[Download Assignment 2 — Sword vs. Shield — redacted public copy (.docx)](reports/Assignment-02-Sword-vs-Shield-redacted.docx)
+**My service scan shows software and estimated operating system information.**
 
-This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+![My service scan shows software and estimated operating system information.](screenshots/02-service-and-os-scan.jpg)
 
-## Screenshot evidence
+<details>
+<summary>View 1 more screenshot</summary>
 
-Source: Assignment 2 — Sword vs. Shield, Task A, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+**My scan identifies Windows networking services.**
 
-### 1. Initial port scan
+![My scan identifies Windows networking services.](screenshots/03-windows-service-detection.jpg)
 
-![Initial port scan](screenshots/01-initial-port-scan.jpg)
+</details>
 
-### 2. Service and operating-system fingerprinting
+## What I learned
 
-![Service and operating-system fingerprinting](screenshots/02-service-and-os-scan.jpg)
+How to identify exposed services and verify findings before calling them security risks.
 
-### 3. Windows service detection
+## Full lab report
 
-![Windows service detection](screenshots/03-windows-service-detection.jpg)
+[Download my Word report (.docx)](reports/Assignment-02-Sword-vs-Shield-redacted.docx) · [View all screenshots](screenshots)
+
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*

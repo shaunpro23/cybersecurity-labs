@@ -1,63 +1,59 @@
-# Firewall Configuration and Validation
+# Firewall Configuration
 
-**Module 2 | Fall 2026 | CYSE 301**
+[← Back to all labs](../../README.md)
 
-## Objective
-Understand how firewall policy affects network accessibility and service exposure.
+**Tools used:** pfSense, Nmap, Kali Linux  
+**Course:** CYSE 301 | Fall 2026
 
-## Lab environment
-pfSense, Nmap and authorized virtual network hosts.
+## What I did
 
-## Coursework activities
-- Review firewall rules, source and destination criteria, and allow/block actions.
-- Relate WAN and LAN interfaces to network trust boundaries.
-- Study rule ordering and stateful inspection.
-- Compare network scanning observations with the expected effects of firewall policy.
+I created firewall rules to block ping traffic to individual devices and the internal network. I then added an exception to allow FTP and tested whether the rules worked.
 
-## Security analysis
-Least-privilege firewall policies reduce unnecessary exposure. A filtered port or unanswered ping does not prove that a host is offline. Expected policy behavior should be tested and documented, rather than assumed.
+## My results
 
-## SOC relevance
-Network access control, firewall alert interpretation and validation of segmentation.
+My ping tests showed 100% packet loss, while the permitted FTP login worked. A later Nmap scan reported zero responding hosts; this showed the effect of filtering, not that the devices were offline.
 
-## Documented results
+## Proof of my work
 
-Host and LAN ICMP blocking were tested using ping; captured tests show 100% packet loss. An FTP exception permitted a successful test login while ICMP remained blocked. A subsequent Nmap scan reported zero hosts up, which demonstrates the effect of filtering on discovery rather than proving that the hosts were offline.
+**My test shows FTP access working while ping traffic is blocked.**
 
-## Original coursework report (Word)
+![My test shows FTP access working while ping traffic is blocked.](screenshots/06-ftp-and-ping-test.jpg)
 
-[Download Assignment 2 — Sword vs. Shield — redacted public copy (.docx)](../02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx)
+**My pfSense rule blocks ICMP traffic to the internal network.**
 
-This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+![My pfSense rule blocks ICMP traffic to the internal network.](screenshots/03-icmp-lan-block-rule.jpg)
 
-## Screenshot evidence
+<details>
+<summary>View 5 more screenshots</summary>
 
-Source: Assignment 2 — Sword vs. Shield, firewall tasks, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+**Host-specific block rules I configured.**
 
-### 1. Host-specific ICMP block rules
+![Host-specific block rules I configured.](screenshots/01-icmp-host-block-rule.jpg)
 
-![Host-specific ICMP block rules](screenshots/01-icmp-host-block-rule.jpg)
+**Ping verification for the host rule.**
 
-### 2. Ping test with no replies
+![Ping verification for the host rule.](screenshots/02-icmp-host-ping-test.jpg)
 
-![Ping test with no replies](screenshots/02-icmp-host-ping-test.jpg)
+**Ping verification for the LAN rule.**
 
-### 3. LAN ICMP block rule
+![Ping verification for the LAN rule.](screenshots/04-icmp-lan-ping-tests.jpg)
 
-![LAN ICMP block rule](screenshots/03-icmp-lan-block-rule.jpg)
+**The FTP exception I configured.**
 
-### 4. LAN ping verification
+![The FTP exception I configured.](screenshots/05-ftp-exception-rule.jpg)
 
-![LAN ping verification](screenshots/04-icmp-lan-ping-tests.jpg)
+**My follow-up Nmap scan shows no responding hosts.**
 
-### 5. FTP exception rule
+![My follow-up Nmap scan shows no responding hosts.](screenshots/07-post-firewall-nmap-scan.jpg)
 
-![FTP exception rule](screenshots/05-ftp-exception-rule.jpg)
+</details>
 
-### 6. FTP login and ICMP test
+## What I learned
 
-![FTP login and ICMP test](screenshots/06-ftp-and-ping-test.jpg)
+How to configure firewall rules and test whether they enforce the intended policy.
 
-### 7. Post-change scan reporting zero hosts up
+## Full lab report
 
-![Post-change scan reporting zero hosts up](screenshots/07-post-firewall-nmap-scan.jpg)
+[Download my Word report (.docx)](../02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx) · [View all screenshots](screenshots)
+
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*

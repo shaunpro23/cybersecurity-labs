@@ -1,47 +1,43 @@
-# Linux and Windows Password Auditing
+# Password Auditing
 
-**Module 4 | Fall 2026 | CYSE 301**
+[← Back to all labs](../../README.md)
 
-## Objective
-Explore how operating systems manage users, passwords and authentication, and how weak credentials affect security.
+**Tools used:** John the Ripper, Cain & Abel, Kali Linux, Windows 7  
+**Course:** CYSE 301 | Fall 2026
 
-## Lab environment
-Internal Kali Linux, Windows 7 test VM John the Ripper and Cain & Abel.
+## What I did
 
-## Coursework activities
-- Create Linux user groups and examine user and group identifiers.
-- Compare Linux account metadata and protected password storage.
-- Review Windows local account and password-hash concepts.
-- Examine authorized practice-hash auditing and the limitations of dictionary-based testing.
+I created Linux test accounts and groups, then audited disposable Linux and Windows lab passwords to see how easily weak credentials could be recovered.
 
-## Security analysis
-Hashing differs from encryption because it is intended to be one-way. Salts, appropriate password hashing algorithms, unique passwords and MFA reduce credential-related risks. A failed password recovery attempt does not prove a password is strong.
+## My results
 
-## SOC relevance
-Credential security, account auditing and investigation of suspicious authentication activity.
+My Linux audit recovered two test passwords. My Windows coursework also documented password recovery, including one of four hashes in a Cain & Abel test.
 
-## Documented results
+## Proof of my work
 
-Linux test users and group membership were verified. John the Ripper output documents recovery of two Linux test passwords; the report also records recovery of Windows test credentials. Cain & Abel's brute-force dialog reports one of four hashes recovered. Passwords, hash values and university-specific account information are withheld.
+**My John the Ripper results show successful recovery of weak test credentials; values are hidden.**
 
-## Original coursework report (Word)
+![My John the Ripper results show successful recovery of weak test credentials; values are hidden.](screenshots/02-linux-audit-redacted.jpg)
 
-[Download Assignment 4 — Password Auditing — redacted public copy (.docx)](reports/Assignment-04-Password-Auditing-redacted.docx)
+**My Cain & Abel result shows one of four hashes recovered; sensitive values are hidden.**
 
-This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+![My Cain & Abel result shows one of four hashes recovered; sensitive values are hidden.](screenshots/03-cain-brute-force-result.jpg)
 
-## Screenshot evidence
+<details>
+<summary>View 1 more screenshot</summary>
 
-Source: Assignment 4 — Password Cracking, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+**My terminal shows the test users and group membership I created.**
 
-### 1. Linux test account and group verification
+![My terminal shows the test users and group membership I created.](screenshots/01-linux-user-and-group-verification.jpg)
 
-![Linux test account and group verification](screenshots/01-linux-user-and-group-verification.jpg)
+</details>
 
-### 2. Linux audit results with credentials masked
+## What I learned
 
-![Linux audit results with credentials masked](screenshots/02-linux-audit-redacted.jpg)
+Why strong, unique passwords and secure password storage are important.
 
-### 3. Cain & Abel audit result with credential values masked
+## Full lab report
 
-![Cain & Abel audit result with credential values masked](screenshots/03-cain-brute-force-result.jpg)
+[Download my Word report (.docx)](reports/Assignment-04-Password-Auditing-redacted.docx) · [View all screenshots](screenshots)
+
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*

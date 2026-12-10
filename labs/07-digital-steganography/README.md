@@ -1,63 +1,59 @@
 # Digital Steganography
 
-**Module 6 | Fall 2026 | CYSE 301**
+[← Back to all labs](../../README.md)
 
-## Objective
-Distinguish information hiding from cryptographic protection and understand how embedded data can be recovered from media files.
+**Tools used:** Steghide, Windows Command Prompt  
+**Course:** CYSE 301 | Fall 2026
 
-## Lab environment
-Windows 7 virtual machine, Steghide and Windows Command Prompt.
+## What I did
 
-## Coursework activities
-- Prepare a sample text file and a BMP cover image.
-- Work through embedding the message with Steghide and verifying creation of the resulting image.
-- Work through extraction into a separate text file.
-- Use directory listings and file-content inspection to verify the expected output.
+I hid a text file inside a BMP image, opened the image to check its appearance, and extracted the hidden file. I verified the recovered file in Command Prompt.
 
-## Security analysis
-Steganography conceals the existence of information, whereas cryptography protects its readability. A normal-looking image is not proof that it contains no hidden data. File analysis and monitoring may support investigations involving concealed information.
+## My results
 
-## SOC relevance
-Digital evidence handling, data-hiding awareness and verification of file operations.
+I successfully created the image containing hidden data and recovered the text file after correcting a filename error.
 
-## Documented results
+## Proof of my work
 
-The report documents successful embedding of a text file into a BMP image, creation of the stego file, and successful extraction into a separate file after correcting a filename error. Directory listing and content inspection verified the output. The original text, university ID and identifying filename portions are masked; the actual stego file is not published.
+**My Steghide output confirms the hidden file was embedded.**
 
-## Original coursework report (Word)
+![My Steghide output confirms the hidden file was embedded.](screenshots/02-embedding-confirmation.jpg)
 
-[Download Assignment 6 — Digital Steganography — redacted public copy (.docx)](reports/Assignment-06-Digital-Steganography-redacted.docx)
+**My Steghide output confirms successful extraction.**
 
-This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+![My Steghide output confirms successful extraction.](screenshots/05-extraction-confirmation.jpg)
 
-## Screenshot evidence
+<details>
+<summary>View 5 more screenshots</summary>
 
-Source: Assignment 6 — Digital Steganography, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+**The text file I prepared, with private contents hidden.**
 
-### 1. Source text file with private contents masked
+![The text file I prepared, with private contents hidden.](screenshots/01-source-text-file-redacted.jpg)
 
-![Source text file with private contents masked](screenshots/01-source-text-file-redacted.jpg)
+**The image displayed after embedding.**
 
-### 2. Successful embedding confirmation
+![The image displayed after embedding.](screenshots/03-cover-and-stego-image.jpg)
 
-![Successful embedding confirmation](screenshots/02-embedding-confirmation.jpg)
+**My directory listing verifies the image file was created.**
 
-### 3. Cover and stego image displayed
+![My directory listing verifies the image file was created.](screenshots/04-stego-file-directory.jpg)
 
-![Cover and stego image displayed](screenshots/03-cover-and-stego-image.jpg)
+**My directory listing verifies the extracted file exists.**
 
-### 4. Directory verification of stego file
+![My directory listing verifies the extracted file exists.](screenshots/06-extracted-file-directory.jpg)
 
-![Directory verification of stego file](screenshots/04-stego-file-directory.jpg)
+**My content verification, with private information hidden.**
 
-### 5. Successful extraction confirmation
+![My content verification, with private information hidden.](screenshots/07-file-content-verification-redacted.jpg)
 
-![Successful extraction confirmation](screenshots/05-extraction-confirmation.jpg)
+</details>
 
-### 6. Extracted file directory verification
+## What I learned
 
-![Extracted file directory verification](screenshots/06-extracted-file-directory.jpg)
+How information can be hidden inside ordinary-looking files and why file inspection matters.
 
-### 7. File-content inspection with private contents masked
+## Full lab report
 
-![File-content inspection with private contents masked](screenshots/07-file-content-verification-redacted.jpg)
+[Download my Word report (.docx)](reports/Assignment-06-Digital-Steganography-redacted.docx) · [View all screenshots](screenshots)
+
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*

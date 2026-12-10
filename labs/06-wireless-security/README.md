@@ -1,53 +1,47 @@
 # Wireless Network Security
 
-**Module 5 | Fall 2026 | CYSE 301**
+[← Back to all labs](../../README.md)
 
-## Objective
-Compare wireless encryption mechanisms and inspect network traffic from authorized classroom captures.
+**Tools used:** Aircrack-ng, Airdecap-ng, Wireshark  
+**Course:** CYSE 301 | Fall 2026
 
-## Lab environment
-Kali Linux, Aircrack-ng, Airdecap-ng and Wireshark.
+## What I did
 
-## Coursework activities
+I decrypted provided WEP and WPA2 classroom captures and examined the resulting network traffic in Wireshark.
 
-### WEP traffic analysis
-Worked with classroom WEP capture material to understand the weaknesses of legacy wireless encryption and the role of packet analysis.
+## My results
 
-### WPA2 traffic analysis
-Worked through WPA2 capture analysis and the interpretation of decrypted traffic, including protocol inspection in Wireshark.
+I decrypted 142,415 WEP packets, 2,228 WPA packets from the WPA2 practice capture and 1,668 WPA packets from my assigned capture. I also inspected network protocols in Wireshark.
 
-## Security analysis
-WEP is obsolete and should not be used. WPA2 with strong authentication and encryption, or WPA3 where supported, provides stronger protection. Wireless traffic analysis can assist with troubleshooting and security investigations when conducted within approved scope.
+## Proof of my work
 
-## SOC relevance
-Wireless security fundamentals, traffic interpretation and identifying insecure configurations.
+**My WEP decryption output shows 142,415 decrypted packets.**
 
-## Documented results
+![My WEP decryption output shows 142,415 decrypted packets.](screenshots/01-wep-decryption-statistics.jpg)
 
-The WEP practice capture recorded 142,415 decrypted WEP packets. The WPA2 practice capture recorded 2,228 decrypted WPA packets, and the assigned WPA2 capture recorded 1,668. The decrypted capture was inspected in Wireshark, where TCP, ICMPv6, DHCP, TLS, ARP and DNS were visible. These are classroom capture results, not live-network testing. Keys and identifying network details are withheld.
+**My Wireshark analysis shows the protocols in the decrypted traffic.**
 
-## Original coursework report (Word)
+![My Wireshark analysis shows the protocols in the decrypted traffic.](screenshots/04-wireshark-protocol-analysis.jpg)
 
-[Download Assignment 5 — Wireless Security — redacted public copy (.docx)](reports/Assignment-05-Wireless-Security-redacted.docx)
+<details>
+<summary>View 2 more screenshots</summary>
 
-This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+**My WPA2 practice output shows 2,228 decrypted WPA packets.**
 
-## Screenshot evidence
+![My WPA2 practice output shows 2,228 decrypted WPA packets.](screenshots/02-wpa2-decryption-statistics.jpg)
 
-Source: Assignment 5 — Wi-Fi Password Cracking, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+**My assigned WPA2 capture output shows 1,668 decrypted WPA packets.**
 
-### 1. WEP decryption statistics
+![My assigned WPA2 capture output shows 1,668 decrypted WPA packets.](screenshots/03-assigned-wpa2-decryption-statistics.jpg)
 
-![WEP decryption statistics](screenshots/01-wep-decryption-statistics.jpg)
+</details>
 
-### 2. WPA2 practice capture statistics
+## What I learned
 
-![WPA2 practice capture statistics](screenshots/02-wpa2-decryption-statistics.jpg)
+Why outdated wireless encryption is risky and how packet analysis helps investigate network activity.
 
-### 3. Assigned WPA2 capture statistics
+## Full lab report
 
-![Assigned WPA2 capture statistics](screenshots/03-assigned-wpa2-decryption-statistics.jpg)
+[Download my Word report (.docx)](reports/Assignment-05-Wireless-Security-redacted.docx) · [View all screenshots](screenshots)
 
-### 4. Wireshark protocol analysis
-
-![Wireshark protocol analysis](screenshots/04-wireshark-protocol-analysis.jpg)
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*

@@ -1,43 +1,34 @@
-# Network Traffic and Packet Analysis
+# Network Traffic Analysis
 
-**Module 1 | Fall 2026 | CYSE 301**
+[← Back to all labs](../../README.md)
 
-## Objective
-Inspect network communications and interpret packet-level evidence to understand what hosts and services are doing.
+**Tools used:** Wireshark  
+**Course:** CYSE 301 | Fall 2026
 
-## Lab environment
-Wireshark, tcpdump and authorized educational network traffic.
+## What I did
 
-## Coursework activities
-- Examine source and destination addresses, transport ports and protocol fields.
-- Distinguish packets from frames and TCP from UDP.
-- Use protocol filters to investigate DNS, ARP, ICMP and web traffic.
-- Explore how plaintext application protocols such as FTP can expose sensitive information.
+I captured network traffic while another virtual machine scanned the lab network. I examined packet details to see how devices communicated.
 
-## Security analysis
-Packet inspection provides context for identifying unusual connections, unencrypted traffic and potential policy violations. A single packet or port does not establish malicious activity; the surrounding traffic and system context matter.
+## My results
 
-## SOC relevance
-Protocol recognition, evidence collection and investigation of network alerts.
+I identified DNS, ARP and TCP traffic in the capture.
 
-## Documented results
+## Proof of my work
 
-Wireshark captured DNS and ARP traffic and TCP traffic during the external scan. The screenshots show packet-level observations, not proof of an intrusion.
+**My Wireshark capture shows DNS and ARP packets.**
 
-## Original coursework report (Word)
+![My Wireshark capture shows DNS and ARP packets.](screenshots/01-dns-and-arp-capture.jpg)
 
-[Download Assignment 2 — Sword vs. Shield — redacted public copy (.docx)](../02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx)
+**My capture shows TCP traffic generated during the network scan.**
 
-This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+![My capture shows TCP traffic generated during the network scan.](screenshots/02-tcp-traffic-during-scan.jpg)
 
-## Screenshot evidence
+## What I learned
 
-Source: Assignment 2 — Sword vs. Shield, Task A, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+How to read network traffic and recognize common protocols.
 
-### 1. DNS and ARP traffic captured in Wireshark
+## Full lab report
 
-![DNS and ARP traffic captured in Wireshark](screenshots/01-dns-and-arp-capture.jpg)
+[Download my Word report (.docx)](../02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx) · [View all screenshots](screenshots)
 
-### 2. TCP traffic observed during scanning
-
-![TCP traffic observed during scanning](screenshots/02-tcp-traffic-during-scan.jpg)
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*

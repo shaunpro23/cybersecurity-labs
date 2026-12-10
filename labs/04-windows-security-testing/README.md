@@ -1,52 +1,43 @@
-# Windows Security Testing
+# Windows Penetration Testing
 
-**Module 3 | Fall 2026 | CYSE 301**
+[← Back to all labs](../../README.md)
 
-## Objective
-Understand vulnerable services, authorized security assessments, session validation and privilege boundaries.
+**Tools used:** Metasploit, Kali Linux, Windows virtual machines  
+**Course:** CYSE 301 | Fall 2026
 
-## Lab environment
-Kali Linux, Metasploit, Apache and isolated Windows virtual machines.
+## What I did
 
-## Coursework activities
+I tested security weaknesses on Windows XP, Windows 7 and Windows Server 2022 in an authorized classroom environment. I compared the results and checked the access level of successful sessions.
 
-### Windows XP
-Worked through a legacy Windows service assessment in a controlled VM. Initial connectivity troubleshooting was followed by a successful session documented in the submitted report.
+## My results
 
-### Windows 7
-Worked on a client-initiated connection exercise and session troubleshooting. The coursework included Apache hosting in the lab, session validation and review of Windows account privileges. A listening handler alone was not evidence of access; the submitted report later documented session identity.
+I established a session on Windows XP, and my Windows 7 report shows a session with SYSTEM privileges. My Windows Server 2022 test did not establish a session.
 
-### Windows Server 2022
-Explored questions about legacy SMB vulnerabilities and the relevance of OS version and patch status. The documented test did not establish a session.
+## Proof of my work
 
-## Security analysis
-Legacy software and unnecessary services increase risk. Remediation priorities include supported operating systems, security updates, restricted service access, least privilege, endpoint telemetry and network segmentation.
+**My successful Windows XP session returned system information.**
 
-## SOC relevance
-Understanding attacker techniques at a conceptual level, recognizing suspicious connections and evaluating whether evidence supports a security finding.
+![My successful Windows XP session returned system information.](screenshots/01-xp-system-information.jpg)
 
-## Documented results
+**My Windows 7 session returned the SYSTEM account identity.**
 
-The Windows XP assessment established a Meterpreter session and returned system information identifying Windows XP SP3. The Windows Server 2022 test reported that the target was not vulnerable and created no session; this is a result of that specific test, not a guarantee of overall security. The Windows 7 report includes evidence of a session running as NT AUTHORITY\\SYSTEM. Public evidence is limited to non-operational result excerpts; no payloads, credential dumps or exploit configuration instructions are included.
+![My Windows 7 session returned the SYSTEM account identity.](screenshots/03-windows-7-system-identity.jpg)
 
-## Original coursework report (Word)
+<details>
+<summary>View 1 more screenshot</summary>
 
-[Download Assignment 3 — Windows Penetration Testing — redacted public copy (.docx)](reports/Assignment-03-Windows-Penetration-Testing-redacted.docx)
+**My Windows Server 2022 test reported no successful session.**
 
-This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+![My Windows Server 2022 test reported no successful session.](screenshots/02-server-2022-negative-result.jpg)
 
-## Screenshot evidence
+</details>
 
-Source: Lab Assignment 3 — Penetration Testing for Windows, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+## What I learned
 
-### 1. Windows XP system information
+Why patching and limiting privileges matter, and how to distinguish a successful test from a failed one.
 
-![Windows XP system information](screenshots/01-xp-system-information.jpg)
+## Full lab report
 
-### 2. Windows Server 2022 negative test result
+[Download my Word report (.docx)](reports/Assignment-03-Windows-Penetration-Testing-redacted.docx) · [View all screenshots](screenshots)
 
-![Windows Server 2022 negative test result](screenshots/02-server-2022-negative-result.jpg)
-
-### 3. Windows 7 session identity
-
-![Windows 7 session identity](screenshots/03-windows-7-system-identity.jpg)
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*
