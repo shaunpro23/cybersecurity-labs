@@ -38,6 +38,6 @@ Why strong, unique passwords and secure password storage are important.
 
 ## Full lab report
 
-[Download my Word report (.docx)](reports/Assignment-04-Password-Auditing-redacted.docx) · [View all screenshots](screenshots)
+[View my lab report (PDF)](reports/Assignment-04-Password-Auditing-redacted.pdf) · [Download Word report (.docx)](reports/Assignment-04-Password-Auditing-redacted.docx) · [View all screenshots](screenshots)
 
-*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The PDF and Word reports are redacted public copies.*

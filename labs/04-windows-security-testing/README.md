@@ -38,6 +38,6 @@ Why patching and limiting privileges matter, and how to distinguish a successful
 
 ## Full lab report
 
-[Download my Word report (.docx)](reports/Assignment-03-Windows-Penetration-Testing-redacted.docx) · [View all screenshots](screenshots)
+[View my lab report (PDF)](reports/Assignment-03-Windows-Penetration-Testing-redacted.pdf) · [Download Word report (.docx)](reports/Assignment-03-Windows-Penetration-Testing-redacted.docx) · [View all screenshots](screenshots)
 
-*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The PDF and Word reports are redacted public copies.*

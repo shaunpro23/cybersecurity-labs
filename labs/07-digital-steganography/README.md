@@ -54,6 +54,6 @@ How information can be hidden inside ordinary-looking files and why file inspect
 
 ## Full lab report
 
-[Download my Word report (.docx)](reports/Assignment-06-Digital-Steganography-redacted.docx) · [View all screenshots](screenshots)
+[View my lab report (PDF)](reports/Assignment-06-Digital-Steganography-redacted.pdf) · [Download Word report (.docx)](reports/Assignment-06-Digital-Steganography-redacted.docx) · [View all screenshots](screenshots)
 
-*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The Word report is a redacted public copy.*
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The PDF and Word reports are redacted public copies.*
