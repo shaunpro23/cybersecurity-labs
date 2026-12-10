@@ -22,5 +22,26 @@ WEP is obsolete and should not be used. WPA2 with strong authentication and encr
 ## SOC relevance
 Wireless security fundamentals, traffic interpretation and identifying insecure configurations.
 
-## Evidence status
-Wireless decryption and traffic analysis were worked through in coursework. Completion was reported in prior discussions, but exact decryption outcomes and supporting capture screenshots are not independently verified for publication. No network identifiers, keys or raw captures are included.
+## Documented results
+
+The WEP practice capture recorded 142,415 decrypted WEP packets. The WPA2 practice capture recorded 2,228 decrypted WPA packets, and the assigned WPA2 capture recorded 1,668. The decrypted capture was inspected in Wireshark, where TCP, ICMPv6, DHCP, TLS, ARP and DNS were visible. These are classroom capture results, not live-network testing. Keys and identifying network details are withheld.
+
+## Screenshot evidence
+
+Source: Assignment 5 — Wi-Fi Password Cracking, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+
+### 1. WEP decryption statistics
+
+![WEP decryption statistics](screenshots/01-wep-decryption-statistics.jpg)
+
+### 2. WPA2 practice capture statistics
+
+![WPA2 practice capture statistics](screenshots/02-wpa2-decryption-statistics.jpg)
+
+### 3. Assigned WPA2 capture statistics
+
+![Assigned WPA2 capture statistics](screenshots/03-assigned-wpa2-decryption-statistics.jpg)
+
+### 4. Wireshark protocol analysis
+
+![Wireshark protocol analysis](screenshots/04-wireshark-protocol-analysis.jpg)

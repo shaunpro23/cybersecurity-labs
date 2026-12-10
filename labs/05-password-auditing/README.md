@@ -6,7 +6,7 @@
 Explore how operating systems manage users, passwords and authentication, and how weak credentials affect security.
 
 ## Lab environment
-Internal Kali Linux, Windows 7 test VM and John the Ripper.
+Internal Kali Linux, Windows 7 test VM John the Ripper and Cain & Abel.
 
 ## Coursework activities
 - Create Linux user groups and examine user and group identifiers.
@@ -20,5 +20,22 @@ Hashing differs from encryption because it is intended to be one-way. Salts, app
 ## SOC relevance
 Credential security, account auditing and investigation of suspicious authentication activity.
 
-## Evidence status
-The Linux exercise and Windows hash-auditing task were discussed in coursework. Exact audit outcomes and screenshots are not published. No usernames from the university environment, passwords or hashes are included.
+## Documented results
+
+Linux test users and group membership were verified. John the Ripper output documents recovery of two Linux test passwords; the report also records recovery of Windows test credentials. Cain & Abel's brute-force dialog reports one of four hashes recovered. Passwords, hash values and university-specific account information are withheld.
+
+## Screenshot evidence
+
+Source: Assignment 4 — Password Cracking, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+
+### 1. Linux test account and group verification
+
+![Linux test account and group verification](screenshots/01-linux-user-and-group-verification.jpg)
+
+### 2. Linux audit results with credentials masked
+
+![Linux audit results with credentials masked](screenshots/02-linux-audit-redacted.jpg)
+
+### 3. Cain & Abel audit result with credential values masked
+
+![Cain & Abel audit result with credential values masked](screenshots/03-cain-brute-force-result.jpg)

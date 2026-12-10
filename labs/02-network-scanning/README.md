@@ -21,5 +21,22 @@ Open ports indicate reachable services, not necessarily exploitable vulnerabilit
 ## SOC relevance
 Asset discovery, vulnerability triage and critical evaluation of automated analysis.
 
-## Evidence status
-Nmap interpretation was part of the documented coursework. Specific port numbers, host addresses and scan screenshots are omitted because the original results have not been verified for publication.
+## Documented results
+
+The initial scan identified four responding hosts. The report records DNS, HTTP/HTTPS, FTP, SSH, Windows RPC/NetBIOS/SMB and services associated with Splunk. The service scan reported nginx and estimated operating systems; fingerprinting was explicitly uncertain. In the AI evaluation, the student noted that filtered ports, OS uncertainty and internet exposure required additional verification.
+
+## Screenshot evidence
+
+Source: Assignment 2 — Sword vs. Shield, Task A, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+
+### 1. Initial port scan
+
+![Initial port scan](screenshots/01-initial-port-scan.jpg)
+
+### 2. Service and operating-system fingerprinting
+
+![Service and operating-system fingerprinting](screenshots/02-service-and-os-scan.jpg)
+
+### 3. Windows service detection
+
+![Windows service detection](screenshots/03-windows-service-detection.jpg)

@@ -20,5 +20,38 @@ Least-privilege firewall policies reduce unnecessary exposure. A filtered port o
 ## SOC relevance
 Network access control, firewall alert interpretation and validation of segmentation.
 
-## Evidence status
-Firewall configuration and scan comparison were coursework topics. Original firewall rule screenshots and before/after measurements are not included.
+## Documented results
+
+Host and LAN ICMP blocking were tested using ping; captured tests show 100% packet loss. An FTP exception permitted a successful test login while ICMP remained blocked. A subsequent Nmap scan reported zero hosts up, which demonstrates the effect of filtering on discovery rather than proving that the hosts were offline.
+
+## Screenshot evidence
+
+Source: Assignment 2 — Sword vs. Shield, firewall tasks, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+
+### 1. Host-specific ICMP block rules
+
+![Host-specific ICMP block rules](screenshots/01-icmp-host-block-rule.jpg)
+
+### 2. Ping test with no replies
+
+![Ping test with no replies](screenshots/02-icmp-host-ping-test.jpg)
+
+### 3. LAN ICMP block rule
+
+![LAN ICMP block rule](screenshots/03-icmp-lan-block-rule.jpg)
+
+### 4. LAN ping verification
+
+![LAN ping verification](screenshots/04-icmp-lan-ping-tests.jpg)
+
+### 5. FTP exception rule
+
+![FTP exception rule](screenshots/05-ftp-exception-rule.jpg)
+
+### 6. FTP login and ICMP test
+
+![FTP login and ICMP test](screenshots/06-ftp-and-ping-test.jpg)
+
+### 7. Post-change scan reporting zero hosts up
+
+![Post-change scan reporting zero hosts up](screenshots/07-post-firewall-nmap-scan.jpg)

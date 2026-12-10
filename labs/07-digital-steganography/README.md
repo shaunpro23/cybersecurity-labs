@@ -20,5 +20,38 @@ Steganography conceals the existence of information, whereas cryptography protec
 ## SOC relevance
 Digital evidence handling, data-hiding awareness and verification of file operations.
 
-## Evidence status
-The lab was worked through in December 2026. The assignment and discussion support the workflow, but original output screenshots are not included here and the final extraction result is not independently verified. Personal identifiers, passphrases and the original hidden message are excluded.
+## Documented results
+
+The report documents successful embedding of a text file into a BMP image, creation of the stego file, and successful extraction into a separate file after correcting a filename error. Directory listing and content inspection verified the output. The original text, university ID and identifying filename portions are masked; the actual stego file is not published.
+
+## Screenshot evidence
+
+Source: Assignment 6 — Digital Steganography, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
+
+### 1. Source text file with private contents masked
+
+![Source text file with private contents masked](screenshots/01-source-text-file-redacted.jpg)
+
+### 2. Successful embedding confirmation
+
+![Successful embedding confirmation](screenshots/02-embedding-confirmation.jpg)
+
+### 3. Cover and stego image displayed
+
+![Cover and stego image displayed](screenshots/03-cover-and-stego-image.jpg)
+
+### 4. Directory verification of stego file
+
+![Directory verification of stego file](screenshots/04-stego-file-directory.jpg)
+
+### 5. Successful extraction confirmation
+
+![Successful extraction confirmation](screenshots/05-extraction-confirmation.jpg)
+
+### 6. Extracted file directory verification
+
+![Extracted file directory verification](screenshots/06-extracted-file-directory.jpg)
+
+### 7. File-content inspection with private contents masked
+
+![File-content inspection with private contents masked](screenshots/07-file-content-verification-redacted.jpg)

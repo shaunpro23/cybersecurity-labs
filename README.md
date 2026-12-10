@@ -9,15 +9,15 @@ This portfolio documents my semester's hands-on cybersecurity coursework in auth
 
 ## Lab index
 
-| Module | Lab | Tools |
-| --- | --- | --- |
-| 1 | [Network traffic and packet analysis](labs/01-traffic-analysis/README.md) | Wireshark, tcpdump |
-| 2 | [Network scanning and service discovery](labs/02-network-scanning/README.md) | Nmap |
-| 2 | [Firewall configuration and validation](labs/03-firewall-configuration/README.md) | pfSense |
-| 3 | [Windows security testing](labs/04-windows-security-testing/README.md) | Kali Linux, Metasploit, Windows VMs |
-| 4 | [Linux and Windows password auditing](labs/05-password-auditing/README.md) | Linux, John the Ripper |
-| 5 | [Wireless network security](labs/06-wireless-security/README.md) | Aircrack-ng, Airdecap-ng, Wireshark |
-| 6 | [Digital steganography](labs/07-digital-steganography/README.md) | Steghide, Windows CMD |
+| Module | Lab | Tools | Evidence |
+| --- | --- | --- | --- |
+| 1 | [Network traffic and packet analysis](labs/01-traffic-analysis/README.md) | Wireshark, tcpdump | 2 screenshots |
+| 2 | [Network scanning and service discovery](labs/02-network-scanning/README.md) | Nmap | 3 screenshots |
+| 2 | [Firewall configuration and validation](labs/03-firewall-configuration/README.md) | pfSense | 7 screenshots |
+| 3 | [Windows security testing](labs/04-windows-security-testing/README.md) | Kali Linux, Metasploit, Windows VMs | 3 screenshots |
+| 4 | [Linux and Windows password auditing](labs/05-password-auditing/README.md) | Linux, John the Ripper | 3 screenshots |
+| 5 | [Wireless network security](labs/06-wireless-security/README.md) | Aircrack-ng, Airdecap-ng, Wireshark | 4 screenshots |
+| 6 | [Digital steganography](labs/07-digital-steganography/README.md) | Steghide, Windows CMD | 7 screenshots |
 
 ## Skills developed
 
@@ -29,7 +29,7 @@ This portfolio documents my semester's hands-on cybersecurity coursework in auth
 
 ## About this portfolio
 
-These write-ups are reconstructed from my coursework, lab discussions and study notes. They are summaries of exercises worked on, not verbatim assignment submissions or independently verified test reports. Individual results are labeled where evidence is incomplete. Original screenshots and exact findings are not yet included.
+These portfolio write-ups summarize my original Fall 2026 coursework and include 29 selected screenshots extracted from five submitted lab reports. Screenshots are cropped or redacted where necessary for public sharing. Results are reported as documented in the lab evidence, not independently reproduced assessments. Module 1 traffic evidence comes from the network scanning assignment.
 
 All testing was scoped to authorized educational systems. Sensitive identifiers, credentials, hashes, raw captures and exploit payloads are excluded. This repository is intended for educational and defensive security purposes.
 
