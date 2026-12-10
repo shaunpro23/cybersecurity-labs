@@ -1,0 +1,14 @@
+# Keep private lab artifacts out of version control
+.env
+.env.*
+*.pem
+*.key
+*.pcap
+*.pcapng
+*.cap
+*.hash
+accounts.json
+credentials*
+private/
+__pycache__/
+.venv/
