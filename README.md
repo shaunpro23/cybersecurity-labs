@@ -5,7 +5,7 @@ CYSE 301 • Fall 2026
 
 This portfolio features my CYSE 301 Assignments 2–6, completed using virtual machines and classroom network captures. This portfolio shows what I did, the results I obtained, and screenshots of my actual work.
 
-**5 labs · 29 screenshots · 5 PDF reports**
+**5 labs · 29 featured screenshots · 5 expanded PDF reports**
 
 ## My labs
 
@@ -21,7 +21,7 @@ Click any lab to see a short explanation, results, and screenshot evidence.
 
 ## Full lab reports (PDF)
 
-Open the PDF reports for more detail and screenshot evidence.
+Open the PDF reports for the original assignment layouts and expanded screenshot evidence. Sensitive information is masked; a small number of configuration-only or unreviewed images remain withheld.
 
 - **Assignment 2 — Sword vs. Shield** — [PDF](labs/02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.pdf) — network scanning and firewalls
 - **Assignment 3 — Windows Penetration Testing** — [PDF](labs/04-windows-security-testing/reports/Assignment-03-Windows-Penetration-Testing-redacted.pdf)
