@@ -42,6 +42,6 @@ Why outdated wireless encryption is risky and how packet analysis helps investig
 
 ## Full lab report
 
-[View my lab report (PDF)](reports/Assignment-05-Wireless-Security-redacted.pdf) · [Download Word report (.docx)](reports/Assignment-05-Wireless-Security-redacted.docx) · [View all screenshots](screenshots)
+[View my lab report (PDF)](reports/Assignment-05-Wireless-Security-redacted.pdf) · [View all screenshots](screenshots)
 
-*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The PDF and Word reports are redacted public copies.*
+*Classroom lab evidence. Personal identifiers and sensitive data are removed where necessary. The PDF reports are redacted public copies.*
