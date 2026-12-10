@@ -25,6 +25,12 @@ Asset discovery, vulnerability triage and critical evaluation of automated analy
 
 The initial scan identified four responding hosts. The report records DNS, HTTP/HTTPS, FTP, SSH, Windows RPC/NetBIOS/SMB and services associated with Splunk. The service scan reported nginx and estimated operating systems; fingerprinting was explicitly uncertain. In the AI evaluation, the student noted that filtered ports, OS uncertainty and internet exposure required additional verification.
 
+## Original coursework report (Word)
+
+[Download Assignment 2 — Sword vs. Shield — redacted public copy (.docx)](reports/Assignment-02-Sword-vs-Shield-redacted.docx)
+
+This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+
 ## Screenshot evidence
 
 Source: Assignment 2 — Sword vs. Shield, Task A, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.

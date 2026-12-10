@@ -24,6 +24,12 @@ Digital evidence handling, data-hiding awareness and verification of file operat
 
 The report documents successful embedding of a text file into a BMP image, creation of the stego file, and successful extraction into a separate file after correcting a filename error. Directory listing and content inspection verified the output. The original text, university ID and identifying filename portions are masked; the actual stego file is not published.
 
+## Original coursework report (Word)
+
+[Download Assignment 6 — Digital Steganography — redacted public copy (.docx)](reports/Assignment-06-Digital-Steganography-redacted.docx)
+
+This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+
 ## Screenshot evidence
 
 Source: Assignment 6 — Digital Steganography, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.

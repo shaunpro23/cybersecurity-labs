@@ -26,6 +26,12 @@ Wireless security fundamentals, traffic interpretation and identifying insecure 
 
 The WEP practice capture recorded 142,415 decrypted WEP packets. The WPA2 practice capture recorded 2,228 decrypted WPA packets, and the assigned WPA2 capture recorded 1,668. The decrypted capture was inspected in Wireshark, where TCP, ICMPv6, DHCP, TLS, ARP and DNS were visible. These are classroom capture results, not live-network testing. Keys and identifying network details are withheld.
 
+## Original coursework report (Word)
+
+[Download Assignment 5 — Wireless Security — redacted public copy (.docx)](reports/Assignment-05-Wireless-Security-redacted.docx)
+
+This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+
 ## Screenshot evidence
 
 Source: Assignment 5 — Wi-Fi Password Cracking, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.

@@ -29,6 +29,12 @@ Understanding attacker techniques at a conceptual level, recognizing suspicious 
 
 The Windows XP assessment established a Meterpreter session and returned system information identifying Windows XP SP3. The Windows Server 2022 test reported that the target was not vulnerable and created no session; this is a result of that specific test, not a guarantee of overall security. The Windows 7 report includes evidence of a session running as NT AUTHORITY\\SYSTEM. Public evidence is limited to non-operational result excerpts; no payloads, credential dumps or exploit configuration instructions are included.
 
+## Original coursework report (Word)
+
+[Download Assignment 3 — Windows Penetration Testing — redacted public copy (.docx)](reports/Assignment-03-Windows-Penetration-Testing-redacted.docx)
+
+This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+
 ## Screenshot evidence
 
 Source: Lab Assignment 3 — Penetration Testing for Windows, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.

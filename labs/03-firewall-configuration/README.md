@@ -24,6 +24,12 @@ Network access control, firewall alert interpretation and validation of segmenta
 
 Host and LAN ICMP blocking were tested using ping; captured tests show 100% packet loss. An FTP exception permitted a successful test login while ICMP remained blocked. A subsequent Nmap scan reported zero hosts up, which demonstrates the effect of filtering on discovery rather than proving that the hosts were offline.
 
+## Original coursework report (Word)
+
+[Download Assignment 2 — Sword vs. Shield — redacted public copy (.docx)](../02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx)
+
+This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+
 ## Screenshot evidence
 
 Source: Assignment 2 — Sword vs. Shield, firewall tasks, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.

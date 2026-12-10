@@ -24,6 +24,12 @@ Protocol recognition, evidence collection and investigation of network alerts.
 
 Wireshark captured DNS and ARP traffic and TCP traffic during the external scan. The screenshots show packet-level observations, not proof of an intrusion.
 
+## Original coursework report (Word)
+
+[Download Assignment 2 — Sword vs. Shield — redacted public copy (.docx)](../02-network-scanning/reports/Assignment-02-Sword-vs-Shield-redacted.docx)
+
+This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+
 ## Screenshot evidence
 
 Source: Assignment 2 — Sword vs. Shield, Task A, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.

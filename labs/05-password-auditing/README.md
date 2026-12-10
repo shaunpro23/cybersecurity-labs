@@ -24,6 +24,12 @@ Credential security, account auditing and investigation of suspicious authentica
 
 Linux test users and group membership were verified. John the Ripper output documents recovery of two Linux test passwords; the report also records recovery of Windows test credentials. Cain & Abel's brute-force dialog reports one of four hashes recovered. Passwords, hash values and university-specific account information are withheld.
 
+## Original coursework report (Word)
+
+[Download Assignment 4 — Password Auditing — redacted public copy (.docx)](reports/Assignment-04-Password-Auditing-redacted.docx)
+
+This editable report is based on the original submitted Word document. It retains the report text and tables, with selected redacted screenshots and explicit omissions to protect sensitive lab information.
+
 ## Screenshot evidence
 
 Source: Assignment 4 — Password Cracking, Fall 2026. Selected original screenshots are cropped or redacted for public release; results are not independently reproduced.
